@@ -1,8 +1,8 @@
 {
     "name": "makingwaves/merge",
-    "version": "1.0",
+    "version": "1.1",
     "description": "Making Waves - merge",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [
         {
             "name": "makingwaves",
@@ -13,6 +13,7 @@
     "license": "GPL-2.0",
     "minimum-stability": "stable",
     "extra": {
+        "exponential": { "status": "approved" },
         "ezpublish-legacy-extension-name": "merge"
     }
 }

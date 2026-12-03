@@ -61,3 +61,5 @@ Written by Arne Bakkebø, [Making Waves](http://www.makingwaves.no/), on behalf 
 * [Russia](http://iznorvegii.ru/)
 * [Germany](http://norwegenfisch.de/)
 * [Japan](http://seafoodfromnorway.jp/)
+
+**Official status:** Officially Approved for Exponential 6.
