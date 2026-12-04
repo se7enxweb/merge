@@ -1,7 +1,7 @@
 {
-    "name": "makingwaves/merge",
-    "version": "1.1",
-    "description": "Making Waves - merge",
+    "name": "se7enxweb/merge",
+    "version": "1.2",
+    "description": "Merges two Exponential content objects into one from the administration interface.",
     "type": "exponential-extension",
     "authors": [
         {
